@@ -1,12 +1,4 @@
 {
   "version": 1,
-  "entries": {},
-  "source_baselines": [
-    {
-      "repo_url": "https://github.com/runkids/skillshare.git",
-      "skills": [
-        "skills/skillshare"
-      ]
-    }
-  ]
+  "entries": {}
 }
